@@ -36,7 +36,7 @@ if uploaded_file:
     y = data["target"]
 
     # Load selected model
-    model = joblib.load(f"model/{model_name}.pkl")
+   model = joblib.load(f"{model_name}.pkl")
 
     # Predict
     y_pred = model.predict(X)
@@ -58,3 +58,4 @@ with open("test_data.csv", "rb") as file:
         file_name="test_data.csv",
         mime="text/csv"
     )
+
